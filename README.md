@@ -29,7 +29,7 @@ I’m interested in **machine learning, especially reinforcement learning**, and
 ## 🎓 Education
 
 **New York University, Courant Institute – New York, NY**  
-*M.S. in Computer Science | Expected May 2028*  
+*M.S. in Computer Science | Starting Spring 2027*  
 - Spring 2027 coursework: Machine Learning, Reinforcement Learning, Programming Languages
 
 **CUNY Brooklyn College – New York, NY**  
