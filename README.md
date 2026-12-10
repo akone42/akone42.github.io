@@ -19,7 +19,7 @@
 ---
 
 ## About
-I’m a **Computer Science and Computational Mathematics double major** at Brooklyn College, with minors in Data Science and Statistics, graduating in December 2026. Starting in Spring 2027, I’ll be pursuing an **M.S. in Computer Science at NYU’s Courant Institute**.  
+I’m a **Computer Science and Computational Mathematics double major** at Brooklyn College, graduating in December 2026. Starting in Spring 2027, I’ll be pursuing an **M.S. in Computer Science at NYU’s Courant Institute**.  
 I’m interested in **machine learning, especially reinforcement learning**, and in building the systems that scale it. I spent Summer 2026 as a **Software Engineer Intern at Uber**, and I’m currently an undergraduate research assistant at Brooklyn College, comparing transformer and recurrent models on conversational speech.  
 
 💡 **Fun Fact:** I drink way too much tea while coding, it’s basically my debugging fuel. 
@@ -36,7 +36,6 @@ I’m interested in **machine learning, especially reinforcement learning**, and
 *Expected December 2026 | GPA: 3.9*  
 - B.S. in Computer Science  
 - B.S. in Computational Mathematics  
-- Double Minor: Data Science & Statistics  
 - Honors & Awards: Rose Goldstein Memorial Scholarship; Charlotte W. Newcombe Foundation Scholarship; Dean’s List  
 - Relevant coursework: Data Structures and Algorithms, Computer Architecture, Database Systems, Object-Oriented Programming, Operating Systems, Programming Paradigms in C++, Intro to Software Engineering, Design and Implementation of Large-Scale Applications, Linear Algebra, Probability & Statistics, Numerical Analysis, Differential Equations  
 - Graduate courses: Data Mining and Machine Learning
