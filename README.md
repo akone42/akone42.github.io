@@ -12,7 +12,6 @@
 - [Projects](#-featured-projects)  
 - [Programs](#-programs-and-fellowships)  
 - [Skills](#️-skills)  
-- [Resume](assets/Alou_Kone_Resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/alou-kone)    
 - [Contact](mailto:konealoubadra@gmail.com)  
 
